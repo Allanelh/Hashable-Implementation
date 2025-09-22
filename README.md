@@ -22,7 +22,7 @@ Make sure you have a C++ compiler installed:
 
 2. Compile the program:
   ```C
-  g++ -std=c++11 -o hashtable main.cpp
+  g++ -main.cpp -o hashtable main.cpp
   ```
 
 3. Run the program:
